@@ -1,0 +1,13 @@
+{
+    "packages": [
+        {
+            "name": "cross_bezier_orbit",
+            "version": "1.0.0",
+            "category": "video-effects",
+            "description": "左右声道双三次贝塞尔曲线交叉成 X，整体顺时针自转，按音量比例缩放；示波器余晖模糊拖尾范式",
+            "author": "xxjsynjd",
+            "filename": "cross_bezier_orbit_1.0.0_all.wvwhl",
+            "path": "pool/main/c/cross_bezier_orbit/cross_bezier_orbit_1.0.0_all.wvwhl"
+        }
+    ]
+}

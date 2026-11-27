@@ -1,0 +1,11 @@
+Package: cross_bezier_orbit
+Version: 1.0.0
+Architecture: all
+Section: video-effects
+Depends: pygame
+Maintainer: xxjsynjd
+Filename: pool/main/c/cross_bezier_orbit/cross_bezier_orbit_1.0.0_all.wvwhl
+Size: 3069
+MD5sum: a833fe4ab9568d16e6d834d3d874085b
+SHA256: 2a3a21433f0ccdc66142b6e39880292d1b333bca976ffc9e38b35840354baa4f
+Description: 左右声道双三次贝塞尔曲线交叉成 X，整体顺时针自转，按音量比例缩放；示波器余晖模糊拖尾范式

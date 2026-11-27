@@ -25,6 +25,6 @@ jobs:
         run: |
           git config --local user.email "actions@github.com"
           git config --local user.name "GitHub Action Bot"
-          git add pool/ Packages.json -f
-          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-build plugins and update Packages.json"
+          git add pool/ dists/ Packages.json -f
+          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-build plugins and update Debian Packages index + Packages.json"
           git push

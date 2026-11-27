@@ -1,0 +1,10 @@
+Origin: xxjsynjd
+Label: TWMXPEM Plugin Store
+Suite: termux-main
+Component: main
+Architecture: all
+Description: TWMXPEM official plugin store - main component, all architecture
+MD5sum:
+ c00ee529726627b74b069f89a239119b 467 main/binary-all/Packages
+SHA256:
+ 01fe65c805c78db69176911ae948cda9b525341664fb8a804151d3b822f81617 467 main/binary-all/Packages
